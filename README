@@ -1,0 +1,33 @@
+
+# Media & Music Management Platform
+
+A centralized platform for managing music assets, artists, media content,
+and record label operations under Evagryyn Samsons Musical Art.
+
+## 🎵 Features
+- Artist & talent management
+- Music catalog & metadata management
+- Media uploads (audio, video, artwork)
+- Release planning & tracking
+- Team collaboration tools
+
+## 🏗️ Project Structure
+- `/src` – Core application code
+- `/assets` – Media and static files
+- `/docs` – Documentation and planning
+
+## 🌱 Branching Strategy
+- `main` – Production-ready code
+- `dev` – Active development
+- `feature/*` – New features and improvements
+
+## 🚀 Getting Started
+1. Clone the repository
+2. Create a feature branch from `dev`
+3. Commit changes and open a pull request
+
+## 🏷️ Organization
+**Evagryyn Samsons Musical Art**
+
+## 📜 License
+MIT License
